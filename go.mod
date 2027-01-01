@@ -2,7 +2,7 @@ module github.com/karlderkaefer/cdk-notifier
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/Masterminds/sprig/v3 v3.3.0
